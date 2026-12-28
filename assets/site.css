@@ -362,6 +362,7 @@ main:focus{outline:none}
 .staaf__baan{height:14px;margin-top:6px;border-radius:999px;background:var(--wit);overflow:hidden}
 .staaf__vul{height:100%;border-radius:999px;background:var(--bordeaux);transform-origin:left}
 .staaf--klein .staaf__vul{background:var(--blauw)}
+.proza > * + .lijst{margin-top:1em}
 @media (min-width:860px){.voet__raster{grid-template-columns:minmax(0,5fr) minmax(0,3fr) minmax(0,4fr);gap:56px}}
 
 @media (prefers-reduced-motion:reduce){
@@ -371,4 +372,3 @@ main:focus{outline:none}
   .kop .nav,.menuknop,.previewstrook,.skiplink{display:none!important}
   .band,.voet{background:none;color:var(--inkt)}
 }
-.proza > * + .lijst{margin-top:1em}
