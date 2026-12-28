@@ -394,7 +394,7 @@ main:focus{outline:none}
 @media (min-width:860px){.routes--kaarten{gap:24px}}
 .expertises--kaarten{gap:14px;margin-top:32px}
 .expertises--kaarten li{padding:20px 22px;border:0;border-radius:var(--r-kaart);background:var(--wit)}
-@media (min-width:700px){.expertises--kaarten{gap:20px}}
+@media (min-width:700px){.expertises--kaarten{gap:20px;grid-template-columns:repeat(2,minmax(0,1fr))}}
 .film{display:block;width:100%;max-width:560px;height:auto;aspect-ratio:1/1;border:1px solid var(--rand);border-radius:var(--r-beeld);background:var(--zand)}
 @media (min-width:860px){.voet__raster{grid-template-columns:minmax(0,5fr) minmax(0,3fr) minmax(0,4fr);gap:56px}}
 
