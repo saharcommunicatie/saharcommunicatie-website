@@ -304,13 +304,13 @@ main:focus{outline:none}
 .hero__paneel:has(.illu) > .icoon{display:none}
 @media (min-width:960px){.hero__paneel:has(.illu){gap:20px;padding:32px 36px}}
 
-.a-zweef{animation:zweef 6s ease-in-out infinite}
-.a-zweef--2{animation-delay:-3s}
-.a-tik{animation:tik 1.6s ease-in-out infinite}.a-tik--2{animation-delay:.2s}.a-tik--3{animation-delay:.4s}
+.a-zweef{animation:zweef 2.4s ease-in-out 2}
+.a-zweef--2{animation-delay:.4s}
+.a-tik{animation:tik 1.5s ease-in-out 3}.a-tik--2{animation-delay:.2s}.a-tik--3{animation-delay:.4s}
 .a-teken{stroke-dasharray:1;animation:teken 2.2s ease-out .3s backwards}
-.a-naald{transform-origin:250px 140px;animation:naald 5s ease-in-out infinite}
-.a-stap{animation:stap 5s ease-in-out infinite}.a-stap--2{animation-delay:.45s}.a-stap--3{animation-delay:.9s}.a-stap--4{animation-delay:1.35s}.a-stap--5{animation-delay:1.8s}
-.a-puls{transform-box:fill-box;transform-origin:center;animation:puls 3.2s ease-out infinite}.a-puls--2{animation-delay:.8s}.a-puls--3{animation-delay:1.6s}.a-puls--4{animation-delay:2.4s}
+.a-naald{transform-origin:250px 140px;animation:naald 4.6s ease-in-out 1}
+.a-stap{animation:op .5s ease-out .2s backwards}.a-stap--2{animation-delay:.5s}.a-stap--3{animation-delay:.8s}.a-stap--4{animation-delay:1.1s}.a-stap--5{animation-delay:1.4s}
+.a-puls{transform-box:fill-box;transform-origin:center;animation:puls 2.4s ease-out 1}.a-puls--2{animation-delay:.6s}.a-puls--3{animation-delay:1.2s}.a-puls--4{animation-delay:1.8s}
 @keyframes zweef{50%{transform:translateY(-7px)}}
 @keyframes tik{0%,60%,100%{opacity:.3}30%{opacity:1}}
 @keyframes teken{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
@@ -370,6 +370,31 @@ main:focus{outline:none}
 .chips li{max-width:none;padding:6px 14px;border:1.5px solid var(--rand);border-radius:999px;background:var(--wit);font-size:1rem;line-height:1.3;color:var(--inkt)}
 .kolommen--ruim{row-gap:48px}
 .onderkop{margin-top:16px}
+/* Opmaakronde: knoppen, vlakken, kaarten */
+.js .illu:not(.is-zichtbaar) *{animation-play-state:paused}
+@media (max-width:559px){
+  .acties{display:grid;grid-template-columns:1fr}
+  .acties .knop,.kopregel .knop{width:100%}
+}
+.sectie--blauw{background:var(--blauw);color:var(--wit)}
+.sectie--blauw h2{color:var(--wit)}
+.sectie--blauw .hint{color:#DAD9EA}
+.sectie--blauw a,.sectie--blauw a:hover{color:var(--wit)}
+.sectie--blauw :focus-visible{outline-color:var(--wit)}
+.sectie--blauw .film{border:0}
+.sectie--blauw .split{align-items:center}
+.sectie--blauw + .sectie--krap-boven,.sectie--blauw + .afsluiter{padding-top:var(--sectie)}
+.filmtekst{margin-top:8px;max-width:560px}
+.filmtekst summary{display:inline-flex;align-items:center;min-height:44px;font:600 1rem/1.3 var(--font-kop);cursor:pointer;text-decoration:underline;text-underline-offset:.18em}
+.filmtekst p{margin-top:4px;font-size:1rem}
+.kopregel{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 24px}
+.routes--kaarten{gap:20px;margin-top:32px}
+.routes--kaarten .route{grid-template-rows:auto auto 1fr auto;padding:28px 24px 20px;border:1px solid var(--rand);border-radius:var(--r-kaart);background:var(--wit)}
+.routes--kaarten .icoon{width:64px;height:64px;padding:12px;border-radius:50%;background:var(--zand);margin-bottom:8px}
+@media (min-width:860px){.routes--kaarten{gap:24px}}
+.expertises--kaarten{gap:14px;margin-top:32px}
+.expertises--kaarten li{padding:20px 22px;border:0;border-radius:var(--r-kaart);background:var(--wit)}
+@media (min-width:700px){.expertises--kaarten{gap:20px}}
 .film{display:block;width:100%;max-width:560px;height:auto;aspect-ratio:1/1;border:1px solid var(--rand);border-radius:var(--r-beeld);background:var(--zand)}
 @media (min-width:860px){.voet__raster{grid-template-columns:minmax(0,5fr) minmax(0,3fr) minmax(0,4fr);gap:56px}}
 

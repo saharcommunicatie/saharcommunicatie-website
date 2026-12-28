@@ -53,3 +53,19 @@
   }, { threshold: 0.6 });
   Array.prototype.forEach.call(els, function (el) { io.observe(el); });
 })();
+
+// Illustraties bewegen kort, en pas als ze in beeld zijn.
+(function () {
+  var els = document.querySelectorAll('.illu');
+  if (!els.length) return;
+  if (!('IntersectionObserver' in window)) {
+    Array.prototype.forEach.call(els, function (el) { el.classList.add('is-zichtbaar'); });
+    return;
+  }
+  var io = new IntersectionObserver(function (items) {
+    items.forEach(function (i) {
+      if (i.isIntersecting) { i.target.classList.add('is-zichtbaar'); io.unobserve(i.target); }
+    });
+  }, { threshold: 0.4 });
+  Array.prototype.forEach.call(els, function (el) { io.observe(el); });
+})();
